@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate - Luxury Homes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #b5af9c; /* Фоновый цвет контейнера со скриншота */
+        }
+        .bg-sage { background-color: #5b756c; }
+        .text-sage { color: #5b756c; }
+        .bg-cream { background-color: #e9e3d3; }
+        .border-sage { border-color: #5b756c; }
+        
+        /* Стили для скругленных форм из 2-й карточки */
+        .blob-shape {
+            border-radius: 40% 60% 70% 30% / 40% 50% 60% 40%;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8 min-h-screen flex items-center justify-center">
+
+    <div class="max-w-6xl w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Карточка 1: Luxury House For Sale -->
+        <div class="bg-sage rounded-3xl overflow-hidden shadow-xl flex flex-col h-[550px] relative">
+            <div class="p-8 pb-0">
+                <div class="flex items-center gap-2 mb-8">
+                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg>
+                    <div class="text-[10px] uppercase tracking-widest text-white font-bold leading-tight">Real Estate<br><span class="opacity-70 font-normal text-[8px]">Headline Here</span></div>
+                </div>
+                <h2 class="text-4xl font-bold text-white leading-tight uppercase mb-4 tracking-tighter">Luxury House<br>For Sale</h2>
+            </div>
+            <div class="mt-auto relative">
+                <!-- Имитация дома с помощью SVG/Стилизации -->
+                <div class="bg-cream mx-4 rounded-t-2xl p-6 h-64 flex flex-col justify-between">
+                    <div class="w-full h-40 bg-gray-200 rounded-lg overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6199f7c009?auto=format&fit=crop&q=80&w=800" alt="Luxury House" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-[10px] text-sage text-center italic mt-4 px-4">
+                        From the scent of coffee in the morning to the sound of laughter, some homes are just made for creating memories.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Карточка 2: Your Guide -->
+        <div class="bg-cream rounded-3xl overflow-hidden shadow-xl flex flex-col h-[550px] p-8">
+            <div class="flex items-center gap-2 mb-8">
+                <svg class="w-6 h-6 text-sage" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg>
+                <div class="text-[10px] uppercase tracking-widest text-sage font-bold leading-tight">Real Estate<br><span class="opacity-70 font-normal text-[8px]">Headline Here</span></div>
+            </div>
+            
+            <div class="bg-sage text-white p-10 rounded-[40px] mb-6 flex items-center justify-center text-center">
+                <h2 class="text-2xl font-medium leading-snug">Your Guide<br>to a Happy<br>New Home<br>Purchase</h2>
+            </div>
+
+            <div class="mt-4 text-right">
+                <p class="text-[11px] text-sage leading-relaxed max-w-[200px] ml-auto">
+                    Four essential tips to make your home buying journey smooth and successful
+                </p>
+            </div>
+
+            <div class="mt-auto flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-sage text-white text-[9px] rounded-full">Financial Plan</span>
+                <span class="px-3 py-1 border border-sage text-sage text-[9px] rounded-full">Get Inspection</span>
+                <span class="px-3 py-1 border border-sage text-sage text-[9px] rounded-full">Hire Local Agent</span>
+                <span class="px-3 py-1 border border-sage text-sage text-[9px] rounded-full">Look Beyond the Wall</span>
+                <span class="px-3 py-1 bg-sage text-white text-[9px] rounded-full">Find Perfect Location</span>
+            </div>
+        </div>
+
+        <!-- Карточка 3: Family Dreams -->
+        <div class="bg-cream rounded-3xl overflow-hidden shadow-xl flex flex-col h-[550px] relative">
+            <div class="p-8 z-10">
+                <div class="flex items-center gap-2 mb-8">
+                    <svg class="w-6 h-6 text-sage" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg>
+                    <div class="text-[10px] uppercase tracking-widest text-sage font-bold leading-tight">Real Estate<br><span class="opacity-70 font-normal text-[8px]">Headline Here</span></div>
+                </div>
+                <h2 class="text-2xl font-semibold text-sage leading-tight">It All Starts With<br>Understanding Your<br>Family's Dreams</h2>
+            </div>
+            
+            <div class="px-4 flex-grow flex items-center">
+                <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&q=80&w=800" alt="Interior" class="rounded-2xl h-64 w-full object-cover">
+            </div>
+
+            <div class="p-8 pt-0 text-center">
+                <p class="text-[11px] text-sage px-6">
+                    We sit down with you to listen about your budget, your needs, and the life you envision in your new home.
+                </p>
+                <div class="mt-4 text-[8px] text-sage opacity-60">
+                    (00) 0000-0000 | www.yourwebsite.com
+                </div>
+            </div>
+        </div>
+
+        <!-- Карточка 4: Testimonials -->
+        <div class="bg-sage rounded-3xl overflow-hidden shadow-xl flex flex-col h-[550px] p-8 text-white">
+            <div class="flex items-center gap-2 mb-12">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg>
+                <div class="text-[10px] uppercase tracking-widest font-bold leading-tight">Real Estate<br><span class="opacity-70 font-normal text-[8px]">Headline Here</span></div>
+            </div>
+
+            <h2 class="text-2xl font-semibold mb-2 text-center">Don't Just Take Our<br>Word For It</h2>
+            <p class="text-[11px] text-center opacity-80 mb-12">
+                Hear directly from the homeowners we've had the honor of guiding on their journey.
+            </p>
+
+            <div class="space-y-4">
+                <!-- Отзыв 1 -->
+                <div class="bg-cream/10 p-4 rounded-2xl flex gap-3 items-center">
+                    <img src="https://i.pravatar.cc/100?u=1" class="w-10 h-10 rounded-full grayscale" alt="User">
+                    <div>
+                        <div class="text-[10px] font-bold">Luana Freire</div>
+                        <p class="text-[8px] opacity-70 leading-tight">As first-time homebuyers, we were so nervous and confused. We felt so cared for and never pressured.</p>
+                    </div>
+                </div>
+                <!-- Отзыв 2 -->
+                <div class="bg-cream/10 p-4 rounded-2xl flex gap-3 items-center">
+                    <img src="https://i.pravatar.cc/100?u=2" class="w-10 h-10 rounded-full grayscale" alt="User">
+                    <div>
+                        <div class="text-[10px] font-bold">Ryo Swasteri</div>
+                        <p class="text-[8px] opacity-70 leading-tight">Selling our family home of 20 years was emotional. They handled it with such grace and professionalism.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Карточка 5: Realize Dreams -->
+        <div class="bg-cream rounded-3xl overflow-hidden shadow-xl flex flex-col h-[550px] relative">
+            <div class="p-8">
+                <div class="flex items-center gap-2 mb-8">
+                    <svg class="w-6 h-6 text-sage" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg>
+                    <div class="text-[10px] uppercase tracking-widest text-sage font-bold leading-tight">Real Estate<br><span class="opacity-70 font-normal text-[8px]">Headline Here</span></div>
+                </div>
+            </div>
+
+            <div class="flex-grow flex items-end">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800" alt="Agent" class="h-full w-full object-cover object-top grayscale contrast-125">
+                
+                <div class="absolute right-6 top-32 text-right">
+                    <h2 class="text-2xl font-semibold text-sage leading-tight mb-6">We're Here to<br>Help Realize Your<br>Dreams</h2>
+                    
+                    <div class="space-y-2 inline-block">
+                        <div class="px-4 py-2 border border-sage rounded-full text-[10px] text-sage bg-white/50">(00) 0000-0000</div>
+                        <div class="px-4 py-2 border border-sage rounded-full text-[10px] text-sage bg-white/50">www.yourwebsite.com</div>
+                        <div class="px-4 py-2 border border-sage rounded-full text-[10px] text-sage bg-white/50">Street Avenue, St. Beach</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Карточка 6: Relax -->
+        <div class="bg-sage rounded-3xl overflow-hidden shadow-xl flex flex-col h-[550px] relative">
+            <div class="p-8 text-white z-10">
+                <div class="flex items-center gap-2 mb-8">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg>
+                    <div class="text-[10px] uppercase tracking-widest font-bold leading-tight">Real Estate<br><span class="opacity-70 font-normal text-[8px]">Headline Here</span></div>
+                </div>
+                <h2 class="text-2xl font-semibold leading-tight mb-4">Sit Back And Relax,<br>Let Us Take Care Of<br>Everythings</h2>
+                <p class="text-[10px] opacity-70 max-w-[200px]">Leave the process to us. We handle the marketing and negotiations to get you a great price.</p>
+            </div>
+
+            <div class="mt-auto relative h-64">
+                <!-- Абстрактная форма -->
+                <div class="absolute inset-0 bg-cream rounded-tl-[100px] z-0"></div>
+                <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=800" alt="Sofa" class="absolute bottom-0 right-0 w-full h-48 object-cover object-center z-10 rounded-tl-[80px]">
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
